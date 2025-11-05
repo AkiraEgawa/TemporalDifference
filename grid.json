@@ -1,0 +1,63 @@
+{
+  "environment": {
+    "type": "Gridworld",
+    "size": [3, 3],
+    "actions": ["up", "down", "left", "right"]
+  },
+  "experiences": [
+    {
+      "state": [0, 0],
+      "action": "right",
+      "reward": -1,
+      "next_state": [0, 1]
+    },
+    {
+      "state": [0, 1],
+      "action": "right",
+      "reward": -1,
+      "next_state": [0, 2]
+    },
+    {
+      "state": [0, 2],
+      "action": "down",
+      "reward": -1,
+      "next_state": [1, 2]
+    },
+    {
+      "state": [1, 2],
+      "action": "down",
+      "reward": -1,
+      "next_state": [2, 2]
+    },
+    {
+      "state": [2, 2],
+      "action": "right",
+      "reward": -2,
+      "next_state": [2, 2]
+    },
+    {
+      "state": [2, 2],
+      "action": "up",
+      "reward": -1,
+      "next_state": [1, 2]
+    },
+    {
+      "state": [1, 2],
+      "action": "left",
+      "reward": -1,
+      "next_state": [1, 1]
+    },
+    {
+      "state": [1, 1],
+      "action": "down",
+      "reward": -1,
+      "next_state": [2, 1]
+    },
+    {
+      "state": [2, 1],
+      "action": "right",
+      "reward": 10,
+      "next_state": [2, 2]
+    }
+  ]
+}
